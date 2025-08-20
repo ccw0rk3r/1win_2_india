@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@ftw_11_bot - Signals</title>
+    <title>Mines Predictor 3.0 - Signals</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
     <style>
         * {
@@ -95,7 +95,7 @@
             100% { opacity: 1; transform: scale(1) rotate(0deg); }
         }
 
-        .game-option, .signal-btn, .back-btn, .play-real-mines-btn, .telegram-link {
+        .game-option, .signal-btn, .back-btn, .play-real-mines-btn {
             display: block;
             padding: 15px;
             margin: 8px 0;
@@ -295,24 +295,11 @@
             box-shadow: 0 0 15px rgba(0, 136, 204, 0.7);
         }
 
-        .telegram-link {
-            background: #0088cc;
-            color: #fff;
-            text-decoration: none;
-            font-size: 1rem;
-        }
-
-        .telegram-link:hover {
-            background: #00aaff;
-            transform: scale(1.05);
-            box-shadow: 0 0 15px rgba(0, 136, 204, 0.7);
-        }
-
         /* Адаптивность */
         @media (max-width: 600px) {
             h1 { font-size: 2rem; }
             .container { padding: 15px; max-width: 100%; }
-            .game-option, .signal-btn, .back-btn, .play-real-mines-btn, .telegram-link { font-size: 1rem; padding: 12px; }
+            .game-option, .signal-btn, .back-btn, .play-real-mines-btn { font-size: 1rem; padding: 12px; }
             .mines-grid { max-width: 250px; }
             .mines-cell.revealed::after { font-size: 1.5rem; }
             .aviator-logo { width: 100px; height: 100px; }
@@ -323,7 +310,7 @@
         @media (max-width: 400px) {
             h1 { font-size: 1.8rem; }
             .mines-grid { max-width: 200px; }
-            .game-option, .signal-btn, .back-btn, .play-real-mines-btn, .telegram-link { padding: 10px; }
+            .game-option, .signal-btn, .back-btn, .play-real-mines-btn { padding: 10px; }
             .guide-image { max-width: 200px; }
         }
     </style>
@@ -333,12 +320,11 @@
     <div class="container">
         <!-- Главное меню -->
         <div class="section active" id="menu">
-            <h1>@ftw_11_bot</h1>
+            <h1>Mines Predictor 3.0</h1>
             <div class="game-option recommended" onclick="showSection('mines')">Mines</div>
             <div class="game-option" onclick="showSection('aviator')">Aviator</div>
             <a href="https://1wfzws.life/v3/aggressive-casino?p=vupl" class="play-real-mines-btn" target="_blank">Play in Real Mines</a>
             <div class="game-option" onclick="showSection('guide')">Guide</div>
-            <a href="https://t.me/ftw_11_bot" class="telegram-link" target="_blank">Join @ftw_11_bot</a>
         </div>
 
         <!-- Mines -->
@@ -348,7 +334,6 @@
             <button class="signal-btn" id="minesSignalBtn">SIGNAL</button>
             <a href="https://1wfzws.life/v3/aggressive-casino?p=vupl" class="play-real-mines-btn" target="_blank">Play in Real Mines</a>
             <button class="back-btn" onclick="showSection('menu')">Back</button>
-            <a href="https://t.me/ftw_11_bot" class="telegram-link" target="_blank">Get More on @ftw_11_bot</a>
         </div>
 
         <!-- Aviator -->
@@ -359,7 +344,6 @@
             <button class="signal-btn" id="aviatorSignalBtn">SIGNAL</button>
             <a href="https://1wfzws.life/v3/aggressive-casino?p=vupl" class="play-real-mines-btn" target="_blank">Play in Real Mines</a>
             <button class="back-btn" onclick="showSection('menu')">Back</button>
-            <a href="https://t.me/ftw_11_bot" class="telegram-link" target="_blank">Get More on @ftw_11_bot</a>
         </div>
 
         <!-- Guide -->
@@ -373,7 +357,6 @@
                 <img src="img5.png" alt="Guide Image 5" class="guide-image">
             </div>
             <button class="back-btn" onclick="showSection('menu')">Back</button>
-            <a href="https://t.me/ftw_11_bot" class="telegram-link" target="_blank">Get More on @ftw_11_bot</a>
         </div>
     </div>
 
